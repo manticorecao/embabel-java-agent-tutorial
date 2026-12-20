@@ -56,6 +56,7 @@ public class WeatherAgent {
                         User input: %s""".formatted(userInput.getContent()),
                 City.class
         );
+
     }
 
     @Action

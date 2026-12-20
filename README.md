@@ -2,8 +2,8 @@
 
 ![Build](https://github.com/your-username/embabel01/actions/workflows/maven.yml/badge.svg)
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) 
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
 
 A weather query agent built with the [Embabel framework](https://github.com/embabel/embabel-agent).
@@ -109,9 +109,9 @@ Integration tests test the complete agent workflow with mocked LLM responses.
 
 ## Technology Stack
 
-- **Framework**: Spring Boot 3.5.13
-- **Agent Framework**: Embabel 0.3.5
-- **LLM Provider**: DeepSeek
+- **Framework**: Spring Boot 4.1.0
+- **Agent Framework**: Embabel 1.5.5
+- **LLM Provider**: OpenAI
 - **Weather API**: OpenWeatherMap
 - **HTTP Client**: Spring RestTemplate
 
