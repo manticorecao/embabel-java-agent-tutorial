@@ -32,7 +32,7 @@
 
         <dependency>
             <groupId>com.embabel.agent</groupId>
-            <artifactId>embabel-agent-starter-deepseek</artifactId>
+            <artifactId>embabel-agent-starter-openai</artifactId>
             <version>${embabel-agent.version}</version>
         </dependency>
 

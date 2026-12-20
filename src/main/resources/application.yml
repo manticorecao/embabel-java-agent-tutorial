@@ -4,12 +4,13 @@ spring:
 
 embabel:
   models:
-    default-llm: deepseek-chat
+    default-llm: gpt-6-luna
   agent:
     platform:
       models:
-        deepseek:
-          api-key: ${DEEPSEEK_API_KEY}
+        openai:
+          api-key: ${OPENAI_API_KEY}
+          base-url: https://api.teamorouter.com/v1
 
 openweather:
   api:
