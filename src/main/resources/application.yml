@@ -2,15 +2,29 @@ spring:
   application:
     name: embabel-java-agent-tutorial
 
+#真实模型
+#embabel:
+#  models:
+#    default-llm: gpt-6-luna
+#  agent:
+#    platform:
+#      models:
+#        openai:
+#          api-key: ${OPENAI_API_KEY}
+#          base-url: https://api.teamorouter.com/v1
+
+#本地模型，olmx -> OpenAI API -> http://127.0.0.1:52011/v1
 embabel:
   models:
-    default-llm: gpt-6-luna
+    default-llm: gpt-oss-20b-Derestricted
   agent:
     platform:
       models:
         openai:
-          api-key: ${OPENAI_API_KEY}
-          base-url: https://api.teamorouter.com/v1
+          api-key: ${LOCAL_API_KEY}
+          base-url: http://127.0.0.1:52011/v1
+
+
 
 openweather:
   api:
